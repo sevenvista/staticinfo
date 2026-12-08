@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maybuy.com 系統維護公告：2026 年 12 月 9 日 05:00 至 12:00（台灣時間）。">
+  <title>系統維護中｜Maybuy.com</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <span id="zh-TW" class="language-target" aria-hidden="true"></span>
+  <span id="en" class="language-target" aria-hidden="true"></span>
+
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="maybuy_logo.png" alt="Maybuy.com" width="1841" height="704">
+      <nav class="language-switch" aria-label="語言 / Language">
+        <a href="#zh-TW" lang="zh-TW">繁體中文</a>
+        <a href="#en" lang="en">English</a>
+      </nav>
+    </header>
+
+    <main class="notice">
+      <p class="status">
+        <span class="translation-zh" lang="zh-TW">例行維護公告</span>
+        <span class="translation-en" lang="en">Scheduled maintenance</span>
+      </p>
+      <h1>
+        <span class="translation-zh" lang="zh-TW">系統維護中</span>
+        <span class="translation-en" lang="en">Site under maintenance</span>
+      </h1>
+      <p class="intro">
+        <span class="translation-zh" lang="zh-TW">Maybuy.com 正在進行系統維護，期間網站服務暫停。</span>
+        <span class="translation-en" lang="en">Maybuy.com is temporarily unavailable while we perform scheduled maintenance.</span>
+      </p>
+
+      <section class="schedule" aria-labelledby="schedule-heading">
+        <div class="schedule-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="16" rx="3"/>
+            <path d="M7.5 3v4M16.5 3v4M3 10h18m-13 5h2m4 0h2"/>
+          </svg>
+        </div>
+        <div class="schedule-day">
+          <h2 id="schedule-heading">
+            <span class="translation-zh" lang="zh-TW">預定維護時段</span>
+            <span class="translation-en" lang="en">Maintenance window</span>
+          </h2>
+          <time class="schedule-date" datetime="2026-12-09">
+            <span class="translation-zh" lang="zh-TW">2026 年 12 月 9 日（三）</span>
+            <span class="translation-en" lang="en">Wednesday, 9 December 2026</span>
+          </time>
+        </div>
+        <p class="schedule-hours">
+          <span class="time-range">
+            <time datetime="2026-12-09T05:00:00+08:00">
+              <span class="translation-zh" lang="zh-TW">05:00</span>
+              <span class="translation-en" lang="en">5:00 AM</span>
+            </time>
+            –
+            <time datetime="2026-12-09T12:00:00+08:00">
+              <span class="translation-zh" lang="zh-TW">12:00</span>
+              <span class="translation-en" lang="en">12:00 PM</span>
+            </time>
+          </span>
+          <span class="time-zone">
+            <span class="translation-zh" lang="zh-TW">台灣時間（UTC+8）</span>
+            <span class="translation-en" lang="en">Taiwan time (UTC+8)</span>
+          </span>
+        </p>
+      </section>
+
+      <p class="apology">
+        <span class="translation-zh" lang="zh-TW">造成不便，敬請見諒。感謝您的耐心等候。</span>
+        <span class="translation-en" lang="en">We apologize for the inconvenience and thank you for your patience.</span>
+      </p>
+    </main>
+  </div>
+
+  <script>
+    function updateLanguage() {
+      const english = window.location.hash === "#en";
+      document.documentElement.lang = english ? "en" : "zh-TW";
+      document.title = english ? "Scheduled Maintenance | Maybuy.com" : "系統維護中｜Maybuy.com";
+
+      for (const link of document.querySelectorAll(".language-switch a")) {
+        if (link.hash === (english ? "#en" : "#zh-TW")) {
+          link.setAttribute("aria-current", "true");
+        } else {
+          link.removeAttribute("aria-current");
+        }
+      }
+    }
+
+    updateLanguage();
+    window.addEventListener("hashchange", updateLanguage);
+  </script>
+</body>
+</html>

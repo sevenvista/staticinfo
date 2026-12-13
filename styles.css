@@ -161,25 +161,17 @@ h1 {
 }
 
 .schedule h2,
-.schedule-hours {
+.time-zone {
   margin: 0;
 }
 
-.schedule-date,
-.time-range {
+.schedule-date {
+  display: block;
   font-weight: 700;
 }
 
-.schedule-hours {
-  text-align: right;
-}
-
-.time-range {
-  white-space: nowrap;
-}
-
 .time-zone {
-  display: block;
+  text-align: right;
 }
 
 @media (max-width: 40rem) {
@@ -187,7 +179,7 @@ h1 {
     grid-template-columns: auto minmax(0, 1fr);
   }
 
-  .schedule-hours {
+  .time-zone {
     grid-column: 2;
     text-align: left;
   }

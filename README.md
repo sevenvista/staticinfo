@@ -1,6 +1,6 @@
 # Maybuy.com maintenance notice
 
-The static page announces maintenance from 10:02 on 13 December 2026 to 04:00 on 14 December 2026, Taiwan time (UTC+8). Traditional Chinese is the default; `#en` opens the English version directly. No build step is required.
+The static page announces maintenance from 10:02 on 13 December 2026 to 20:50 on 14 December 2026, Taiwan time (UTC+8). Traditional Chinese is the default; `#en` opens the English version directly. No build step is required.
 
 ## Preview locally
 
